@@ -864,6 +864,8 @@
 - Awesome VLA Study [[repo](https://github.com/MilkClouds/awesome-vla-study)]
 - Physical AI Atlas — open dataset (CC BY 4.0) of the physical AI ecosystem: humanoid robots, industrial platforms, VLA models, embedded chips, simulators and labs, bilingual FR/EN and dated per entry [[repo](https://github.com/PlbKin190/physical-ai-atlas-data)] [[site](https://www.d-fairy.fr/atlas/)]
 
+- Botstest — directory of robot models, VLA resources, datasets and development tools [[website](https://botstest.com/)]
+
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=jonyzhang2023/awesome-embodied-vla-va-vln&type=Date)](https://star-history.com/#jonyzhang2023/awesome-embodied-vla-va-vln&Date)
