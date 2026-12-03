@@ -863,6 +863,7 @@
 - Awesome-Physical-AI [[repo](https://github.com/keon/awesome-physical-ai)]
 - Awesome VLA Study [[repo](https://github.com/MilkClouds/awesome-vla-study)]
 - Physical AI Atlas — open dataset (CC BY 4.0) of the physical AI ecosystem: humanoid robots, industrial platforms, VLA models, embedded chips, simulators and labs, bilingual FR/EN and dated per entry [[repo](https://github.com/PlbKin190/physical-ai-atlas-data)] [[site](https://www.d-fairy.fr/atlas/)]
+- Awesome-Unitree-SDK2-ROS2 — curated MIT open-source diagnostic tools and engineering notes for Unitree humanoid/quadruped SDK2, ROS 2, Isaac Lab 3.0 sim-to-real, MuJoCo URDF/MJCF drift auditing, and XR teleoperation datasets [[repo](https://github.com/zbrteamo/awesome-unitree-sdk2-ros2)]
 
 ## Star History
 
