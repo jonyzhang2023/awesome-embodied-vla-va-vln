@@ -691,6 +691,7 @@
 ## 🧠 Other Multimodal Large Language Model (MLLM)-based/related Embodied Learning
 
 ### 2026
+- [2026] AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control [[paper](https://arxiv.org/pdf/2611.26613)] [[project](https://adu2021.github.io/blog/AgentRoboCritic/)]
 - [2026] RoboReward: General-purpose Vision-Language Reward Models for Robotics [[paper](https://arxiv.org/pdf/2601.00675)] [[project](https://crfm.stanford.edu/helm/robo-reward-bench/latest/)] 
 
 ### 2025
