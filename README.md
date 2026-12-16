@@ -98,6 +98,7 @@
 
 
 
+- [2026] [**Tsinghua**] [**AAAI 27**] WM4VLA: Real-Time VLAs with World Model Foresight [[paper](https://arxiv.org/pdf/2612.17132)] [[project](https://wm4vla.github.io/)] [[code](https://github.com/ky-ji/WM4VLA)]
 - [2026] [**Tencent**] Hy-Embodied-0.5-VLA: From Vision-Language-Action Models to a Real-World Robot Learning Stack [[paper](https://arxiv.org/pdf/2606.14409v1)] [[blog](https://tairos.tencent.com/openSourceModels/hy-embodied-0.5-vla)] [[code](https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA)]
 - [2026] [**Science Robotics**] A careful examination of large behavior models for multitask dexterous manipulation [[paper](https://arxiv.org/pdf/2507.05331)]
 - [2026] [**QWen**] Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments [[paper](https://arxiv.org/pdf/2605.30280)] [[code](https://github.com/QwenLM/Qwen-VLA)]
@@ -460,6 +461,9 @@
 ## 🎬 Vision Action (VA) Models
 
 ### 2026
+- [2026] [**CVPR 26**] Test-time Sparsity for Extreme Fast Action Diffusion [[paper](https://arxiv.org/pdf/2605.13316)] [[code](https://github.com/ky-ji/Test-time-Sparsity)]
+- [2026] [**ICML 26**] Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning [[paper](https://arxiv.org/pdf/2601.12894)] [[project](https://sparse-actiongen.github.io/)] [[code](https://github.com/ky-ji/SAG)]
+- [2025] [**ICLR 26**] BAC: Block-wise Adaptive Caching for Accelerating Diffusion Policy [[paper](https://arxiv.org/pdf/2506.13456)] [[project](https://block-wise-adaptive-caching.github.io/)] [[code](https://github.com/ky-ji/BAC)]
 - [2025] [**ICLR 26**] Compose Your Policies! Improving Diffusion-based or Flow-based Robot Policies via Test-time Distribution-level Composition [[paper](https://arxiv.org/pdf/2510.01068)] [[project](https://sagecao1125.github.io/GPC-Site/)] [[code](https://github.com/SageCao1125/GPC)] 
 - [2026] PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation [[paper](https://arxiv.org/pdf/2601.03782)] [[project](https://point-world.github.io/)] [[code](https://github.com/huangwl18/PointWorld)]
 - [2026] X-Distill: Cross-Architecture Vision Distillation for Visuomotor Learning [[paper](https://arxiv.org/pdf/2601.11269)] [[project](https://x-distill.github.io/)]
