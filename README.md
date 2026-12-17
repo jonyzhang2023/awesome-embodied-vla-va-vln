@@ -126,6 +126,8 @@
 - [2026] ROSClaw [[project](https://www.rosclaw.io/)] [[code](https://github.com/ros-claw/rosclaw)]
 - [2026] SimVLA: A Simple VLA Baseline for Robotic Manipulation [[paper](https://arxiv.org/pdf/2602.18224)]
 - [2026] ActQuant: Sub-4-bit Action-Guided Quantization for Vision-Language-Action Models [[paper](https://arxiv.org/abs/2605.24011)] [[project](https://actquant.github.io/)] [[code](https://github.com/arashakb/ActQuant)]
+- [2026] DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness [[paper](https://arxiv.org/abs/2603.07904)] [[project](https://zhengzihaopku.github.io/DyQ-VLA/)] [[code](https://github.com/zhengzihaoPKU/DyQ-VLA)]
+
 - [2026] GEM-4D: Geometry-Enhanced Video World Models for Robot Manipulation [[paper](https://arxiv.org/pdf/2605.22882)]
 - [2026] Turning Video Models into Generalist Robot Policies [[paper](https://arxiv.org/pdf/2605.27817)] [[project](https://vera.csail.mit.edu/#)]
 - [2026] VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon [[paper](https://arxiv.org/abs/2607.01804)] [[project](https://zju-omniai.github.io/vla-corrector/)] [[code](https://github.com/ZJU-OmniAI/vla-corrector)]
