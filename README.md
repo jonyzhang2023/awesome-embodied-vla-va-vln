@@ -863,6 +863,7 @@
 - Awesome-Physical-AI [[repo](https://github.com/keon/awesome-physical-ai)]
 - Awesome VLA Study [[repo](https://github.com/MilkClouds/awesome-vla-study)]
 - Physical AI Atlas — open dataset (CC BY 4.0) of the physical AI ecosystem: humanoid robots, industrial platforms, VLA models, embedded chips, simulators and labs, bilingual FR/EN and dated per entry [[repo](https://github.com/PlbKin190/physical-ai-atlas-data)] [[site](https://www.d-fairy.fr/atlas/)]
+- Embodied AI Radar — bilingual (EN/ZH) map of embodied AI & robot learning with 2,000+ hand-verified papers, code, datasets, simulators and daily arXiv `cs.RO` feed [[repo](https://github.com/hu-zlatan/embodied-ai-radar)] [[site](https://embodied-ai-radar.com/)]
 
 ## Star History
 
